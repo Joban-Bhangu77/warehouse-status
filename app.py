@@ -6,7 +6,7 @@ app = Flask(__name__)
 def health():
     return jsonify({
         "service": "warehouse-status",
-        "status": "ready"
+        "status": "ok"
     }), 200
 
 if __name__ == "__main__":
